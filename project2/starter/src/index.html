@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="../dist/main.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="css/main.css">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="body">
+ <header class="header">
+  <div class="header__logo">
+    <h1 class="header__title">My Portfolio</h1>
+  </div>
+
+  <input type="checkbox" id="menu-toggle" class="header__toggle">
+
+  <label for="menu-toggle" class="header__hamburger">&#9776;</label>
+
+  <nav class="header__nav">
+    <ul class="header__nav-list">
+      <li class="header__nav-item"><a class="header__nav-link" href="#skills">Skills</a></li>
+      <li class="header__nav-item"><a class="header__nav-link" href="#projects">Projects</a></li>
+      <li class="header__nav-item"><a class="header__nav-link" href="#resume">Resume</a></li>
+      <li class="header__nav-item"><a class="header__nav-link" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <main id="main">
+      <section class="intro-banner">
+     <img src="img/person.png" alt="PWeb developer illustration" class="-banner__profile-img" />
+    <div class="intro-banner__content">
+      <h2>Hi , I'm Rasha Omar,</h2>
+      <p> a Full Stack Developer dedicated to creating impactful digital solutions.</p>
+      <div class="intro-banner__buttons">
+        <button  aria-label="Contact Me">Contact Me</button>
+        <button  aria-label="See All Projects">View Projects</button>
+      </div>
+    </div>
+  </section>
+<section class="skils-section" id="skills">
+    <h2 class="skills__heading">My Skills</h2>
+    <div class="skills__box">
+      <figure class="skills__card">
+        <img src="img/html5-svgrepo-com.png" alt="HTML5 Logo" />
+        <figcaption>HTML5</figcaption>
+      </figure>
+      <figure class="skills__card">
+        <img src="img/css3-svgrepo-com.png" alt="CSS Logo" />
+        <figcaption>CSS</figcaption>
+      </figure>
+      <figure class="skills__card">
+        <img src="img/javaScript-svgrepo-com.png" alt="JavaScript Logo" />
+        <figcaption>JavaScript</figcaption>
+        </figure>
+    </div> </section>
+
+  <section class="projects" id="projects">
+    <h2 class="projects__heading">Latest Projects</h2>
+    <div class="projects__box">
+      
+      <div class="projects__card">
+        <h3>Responsive Portfolio Website</h3>
+        <p>A personal portfolio website to showcase your skills, projects, and contact information. Built using HTML, SCSS, and JavaScript with a responsive layout for all devices.</p>
+        <a href="#" class="projects__link" aria-label="View Project Details">View Project</a>
+      </div>
+  
+      <div class="projects__card">
+        <h3>JavaScript Weather App</h3>
+        <p>A weather application that fetches live weather data using a public API. Users can search for any city and get the current temperature, weather condition, and more.</p>
+                <a href="#" class="projects__link" aria-label="View Project Details">View Project</a>
+
+      </div>
+  
+      <div class="projects__card">
+        <h3>Startup Landing Page</h3>
+        <p>A clean and modern landing page design for a fictional startup. Includes sections like features, testimonials, and a call-to-action. Fully responsive and built with BEM and SCSS.</p>
+                <a href="#" class="projects__link" aria-label="View Project Details">View Project</a>
+
+      </div>
+    </div>
+    <div class="projects__button">
+      <button class="btn btn--attention" aria-label="See All Projects">See All Projects</button>
+    </div>
+  </section>
+  
+  </main>
+  <footer class="footer">
+    <div class="footer__socials">
+      <a href="https://www.linkedin.com/in/rasha-omar-309030289/" aria-label="LinkedIn"><img src="img/linkedin-svgrepo-com (3).png"  class="footer__img" alt="LinkedIn Icon" /></a>
+      <a href="https://github.com/rasha125" aria-label="GitHub"><img src="img/github-142-svgrepo-com.png" class="footer__img" alt="GitHub Icon" /></a>
+      <a href="https://www.facebook.com/rasha.n.sabobeh" aria-label="Twitter"><img src="img/facebook-color-svgrepo-com (2).png"  class="footer__img" alt="Twitter Icon" /></a>
+    </div>
+    <p>&copy; 2025 Rasha Omar. All rights reserved.</p>
+
+  </footer>
+</body>
+
+</html>

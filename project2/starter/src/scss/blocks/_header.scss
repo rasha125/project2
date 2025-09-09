@@ -1,0 +1,89 @@
+@use '../utils/mixins'as *;
+@use '../utils/variables'as *;
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;      
+  z-index: 1000; 
+  @include flex;
+  padding: 10px 10px;
+  background-color: $color-dark;
+  color: #fff;
+  font-weight: bold;
+
+
+ &__logo {
+    font-size: .8rem !important;
+    font-weight: bold;
+    right: 10px;
+}
+
+&__title {
+  margin: 0;
+}
+
+&__nav {
+  position: absolute; 
+  top: 100%;  
+  left: 0;
+  width: 100%;
+  background: $color-dark;
+}
+
+&__nav-list {
+  list-style: none;
+  padding: 5px 10px;
+  margin: 0;
+  max-height: 0;        
+  overflow: hidden;     
+  @include flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: max-height 0.3s ease;
+}
+
+
+&__nav-link {
+  background-color: $color-dark;
+  color: white;
+  text-decoration: none;
+  padding: 0.5em 1em;
+  display: block;
+  text-align: center;
+}
+
+&__toggle {
+  display: none;
+}
+
+&__toggle:checked ~ &__nav &__nav-list {
+  max-height: 500px; 
+}
+
+&__hamburger {
+  display: block;
+  position: absolute;
+  right: 30px;
+  font-size: 20px;
+  cursor: pointer;
+  user-select: none;
+  color: #fff;
+}}
+
+/* للشاشات الكبيرة */
+@media (min-width: 769px) {
+    .header{
+  &__hamburger { display: none;
+ }
+  &__nav { position: static; width: auto; 
+ }
+  &__nav-list {
+    max-height: none;      
+    flex-direction: row; 
+    justify-content: flex-start;  
+    
+  }
+  &__logo { font-size: 1.1rem; }
+}}

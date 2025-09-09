@@ -1,0 +1,65 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+button {
+  font: inherit;
+  background: rgba(95, 95, 95, 0.6156862745);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 0.75rem 1.5rem;
+}
+
+button:hover {
+  background: rgba(69.5, 69.5, 69.5, 0.6156862745);
+  transition: background 0.3s ease-in-out;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+a:hover {
+  color: rgba(95, 95, 95, 0.6156862745);
+  text-decoration: none;
+  transition: color 0.3s ease-in-out;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+body {
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/*# sourceMappingURL=base.css.map */

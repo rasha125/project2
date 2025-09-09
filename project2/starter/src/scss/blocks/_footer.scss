@@ -1,0 +1,38 @@
+@use '../utils/variables'as *;
+.footer {
+  background-color: $color-dark;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  display: block;
+
+    &__socials {
+      a{
+        margin: 0 0.5rem;
+        display: inline-block;
+      }}
+        &__img {
+          width: 15px;
+          height: 15px;
+          transition: filter 0.3s;
+        
+
+        &:hover  {
+          filter: invert(0.5) sepia(1) saturate(5) hue-rotate(180deg);
+        }}
+    }
+  @media (min-width: 769px) {
+.footer {
+  padding: 1rem;
+  margin-top: 5rem;
+  display: block;
+
+
+       &__img {
+          width: 30px;
+          height: 30px;
+        }
+      
+      }}
+  
